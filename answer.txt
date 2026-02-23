@@ -1,0 +1,18 @@
+Overall Design and Class Structure
+    My program is a simple Student Grade Management System. 
+    I created a Student class to store the student’s name and grades. Inside the class, I added methods
+    like add_grade(), calculate_average(), and display_info() because they are the main actions needed in the program.
+
+    I chose to use a class because it helps organize the data and functions together. 
+    It makes the code cleaner and easier to manage. I also separated the main() function so the program flow is clear.
+
+2. Handling User Input and Exception Handling
+    The program uses input() to get the student’s name, menu choice, and grades. 
+    I used .strip() to remove extra spaces. I added try-except to avoid errors. 
+    For example, if the user types letters instead of numbers for the grade, the program won’t crash. 
+    It will just show an error message. I also checked if the grade is between 0 and 100 to make sure the input is valid.
+
+3. One Limitation and Improvement
+    One limitation is that the program can only handle one student at a time.
+    To improve it, I can add another class that stores multiple students in a list. 
+    That way, the program can manage many students instead of just one.
